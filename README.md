@@ -1,9 +1,6 @@
 <div>
 
   <h1>Hi, I'm Paulo Eduardo 👋</h1>
-    <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExOGh4amdzZWlseGt0eHc5NXlkOXBieHlxaGhjZ3lqbzh5am8zdDVnNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/99g28yjISVdavjCNof/giphy.gif" width="270" height="480" align="right">
-  <h3>Trading Systems / Quant Developer — Crypto Market Microstructure</h3>
-
 
   <h4>🛠️ Tech</h4>
   <p>
